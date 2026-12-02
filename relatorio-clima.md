@@ -15,7 +15,7 @@ Crie uma pasta chamada `relatorio-clima` com os arquivos
 
 ## Os dados
 
-As temperaturas de domingo a sábado foram:
+As temperaturas de segunda a domingo foram:
 
 ```js
 const temperaturas = [28, 31, 25, 33, 30, 27, 36];
@@ -61,7 +61,7 @@ A média é a **soma** dividida pela **quantidade**. Você já sabe somar (Texto
 ## Bônus (para quem terminar antes)
 
 1. Crie a função `menorTemperatura(temperaturas)` e mostre a menor temperatura no relatório.
-2. Crie um segundo array com os dias da semana: De segunnda a Domingo
+2. Crie um segundo array com os dias da semana: De Segunda a Domingo
   - Mostre no relatório **qual dia** foi o mais quente: *"Dia mais quente: Sábado (36°C)"*.
 
 > Dica: a temperatura e o dia dela estão na **mesma posição** nos dois arrays.
