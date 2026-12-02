@@ -6,6 +6,12 @@ O Mercadinho da Esquina anota no caderno o valor de cada venda do dia. No fim do
 
 Você foi contratado para criar um programa que gere o **relatório do dia** automaticamente.
 
+## Estrutura
+
+Crie uma pasta chamada `vendas-mercadinho` com os arquivos
+  - index.html
+  - script.js
+
 ## Os dados
 
 As vendas de hoje foram estas:
